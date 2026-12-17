@@ -4,7 +4,7 @@ You may download the official game file and play it locally. All other rights in
 
 ## Istanbul map
 
-© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and OpenMapTiles. The adapted OpenStreetMap database is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Download the map data](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Istanbul-map-data.zip). This data package is optional for players.
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org/) and OpenMapTiles. The adapted OpenStreetMap database is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Download the map data](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/Istanbul-map-data.zip). This data package is optional for players.
 
 The map uses simplified building footprints, street lines, land cover and generic storefront categories. Heights without a measured value are estimated. The model is for entertainment.
 

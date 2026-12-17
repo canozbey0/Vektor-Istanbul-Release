@@ -4,7 +4,7 @@
 
 # VEKTÖR İstanbul
 
-**[▶ VEKTÖR İstanbul’u oyna](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Çevrimdışı indir](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) · [English](README.md)**
+**[▶ VEKTÖR İstanbul’u oyna](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Çevrimdışı indir](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) · [English](README.md)**
 
 </div>
 
@@ -27,8 +27,8 @@ Boğaz’da suya yaklaş, köprünün altından geç ve Beşiktaş’a doğru ya
 
 ### Çevrimdışı oyna
 
-1. Son sürümdeki [Vektor.html](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) dosyasını indir.
-2. Dosyaya çift tıklayarak WebGL 2 destekleyen güncel bir masaüstü tarayıcısında aç. Donanım hızlandırması açık olmalı. Kurulum gerekmez. Dışarıdaki fotoğraf bağlantıları internet gerektirir.
+1. Son sürümdeki [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) dosyasını indir.
+2. ZIP içinden **Vektor.html** dosyasını çıkar. Çift tıklayarak WebGL 2 destekleyen güncel bir masaüstü tarayıcısında aç. Donanım hızlandırması açık olmalı. Kurulum gerekmez. Dışarıdaki fotoğraf bağlantıları internet gerektirir.
 
 ### Proje hakkında
 

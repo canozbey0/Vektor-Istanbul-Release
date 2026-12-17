@@ -4,7 +4,7 @@
 
 # VEKTÖR İstanbul
 
-**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) · [Türkçe](README.tr.md)**
+**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) · [Türkçe](README.tr.md)**
 
 </div>
 
@@ -27,8 +27,8 @@ Press **Uçuşa Başla** to start. Use **W / S** for throttle and the **arrow ke
 
 ### Play offline
 
-1. Download [Vektor.html](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) from the latest release.
-2. Open the file in a recent desktop browser with WebGL 2 and hardware acceleration enabled. No installation or server is required. Optional photo links need a connection.
+1. Download [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) from the latest release.
+2. Extract **Vektor.html** and open it in a recent desktop browser with WebGL 2 and hardware acceleration enabled. No installation or server is required. Optional photo links need a connection.
 
 ### About the project
 
