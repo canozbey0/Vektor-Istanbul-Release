@@ -1,1 +1,37 @@
-# Vektor-Istanbul-Release
+[![VEKTÖR İstanbul · Bosphorus flight simulator](media/cover.jpg)](https://can-ozbey-vektor.mamiozbey.chatgpt.site/)
+
+<div align="center">
+
+# VEKTÖR İstanbul
+
+**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) · [Türkçe](README.tr.md)**
+
+</div>
+
+Skim the Bosphorus, pass under the bridge and bank towards Beşiktaş. In this free-flight browser game, Istanbul is your course. Fly an original four-wing craft across 50 km² of water, streets and hillside neighbourhoods on two continents.
+
+[![An eleven-second in-game flight below the Bosphorus Bridge](media/flight.gif)](https://can-ozbey-vektor.mamiozbey.chatgpt.site/)
+
+### Your first flight
+
+Press **Uçuşa Başla** to start. Use **W / S** for throttle and the **arrow keys** to turn, climb and dive. Hold **Shift** for boost. Tap **C** to switch to the cockpit. The interface is in Turkish.
+
+| Low over the water | Inside the cockpit |
+| --- | --- |
+| ![Water and bridge approach](media/low.jpg) | ![Bridge from the cockpit](media/cockpit.jpg) |
+| Listen for the wind building over the engines as you accelerate. | Watch your G load in a bank and use **Space** to brake. |
+
+### Take a closer look
+
+[Visit Beşiktaş waterfront](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/23). Press **G** to step down to the square and drag to look around. Find the tiled ferry terminal, the Naval Museum and the monument to Barbarossa. Pick **Buradan Uç** to fly over the same spot. Use **B** to return to the guide.
+
+### Play offline
+
+1. Download [Vektor.html](https://github.com/canozbey0/Vektor-Istanbul-Release/releases/latest/download/Vektor.html) from the latest release.
+2. Open the file in a recent desktop browser with WebGL 2 and hardware acceleration enabled. No installation or server is required. Optional photo links need a connection.
+
+### About the project
+
+VEKTÖR İstanbul is a GPT 6.3 Astra benchmark project exploring how well a browser can combine a map-based 3D city, flight physics and responsive audio. The game runs locally in your browser with Three.js. The footage above was captured in the simulator.
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. Geography and building details are approximate. [Credits, map data and usage rights](LICENSE.md).
