@@ -4,7 +4,7 @@
 
 # VEKTÖR İstanbul
 
-**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.3.0/Vektor-Istanbul.zip) · [Türkçe](README.tr.md)**
+**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.4.0/Vektor-Istanbul.zip) · [Türkçe](README.tr.md)**
 
 </div>
 
@@ -21,9 +21,19 @@ Press **Uçuşa Başla** to start. Use **W / S** for throttle and the **arrow ke
 | ![Water and bridge approach](media/low.jpg) | ![Bridge from the cockpit](media/cockpit.jpg) |
 | Listen for the wind building over the engines as you accelerate. | Watch your G load in a bank and use **Space** to brake. |
 
-### New in 1.3 · Beşiktaş Çarşı
+### New in 1.4 · Beşiktaş Final
 
-[Step inside the fish market](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/29) and look up at the three-legged concrete canopy. Then follow the flags along Köyiçi. Eight new stops take you from the eagles of Beşiktaş to the theatre, the mosque courtyard and a rooftop car park. Press **G** to switch between the street and the sky.
+[Fly over Beşiktaş Stadium](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/43) towards the glass tower on the hillside. [Open Süzer Plaza](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/42) for a closer look at its steel crown, then press **G** to see the tower from Gazhane Avenue.
+
+Nine new stops take you past the [Akaretler row houses](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/37/goz), the poets’ park and the bus platforms on Barbaros Boulevard. On the [coastal approach](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/45), follow the school’s red roof and hotel quay towards the ferries.
+
+| [Akaretler](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/37/goz) | [The stadium and Süzer Plaza](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/43) |
+| --- | --- |
+| ![The corner of the Akaretler row houses](media/akaretler.jpg) | ![Beşiktaş Stadium with the glass tower behind it](media/dolmabahce.jpg) |
+
+### Visit the market
+
+[Step inside the fish market](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/29) and look up at the three-legged concrete canopy. Then follow the flags along Köyiçi. Eight stops take you from the eagles of Beşiktaş to the theatre, the mosque courtyard and a rooftop car park. Press **G** to switch between the street and the sky.
 
 | [Fish market](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/29) | [Köyiçi](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/30) |
 | --- | --- |
@@ -33,11 +43,11 @@ Press **Uçuşa Başla** to start. Use **W / S** for throttle and the **arrow ke
 
 ### Return to the waterfront
 
-[Visit Beşiktaş waterfront](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/23). Press **G** to step down to the square and drag to look around. Find the tiled ferry terminal, the Naval Museum and the monument to Barbarossa. Pick **Buradan Uç** to fly over the same spot. Use **B** to return to the 36-stop guide.
+[Visit Beşiktaş waterfront](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/23). Press **G** to step down to the square and drag to look around. Find the tiled ferry terminal, the Naval Museum and the monument to Barbarossa. Pick **Buradan Uç** to fly over the same spot. Use **B** to return to the 45-stop guide.
 
 ### Play offline
 
-1. Download [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.3.0/Vektor-Istanbul.zip) from the latest release.
+1. Download [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.4.0/Vektor-Istanbul.zip) from the latest release.
 2. Extract **Vektor.html** and open it in a recent desktop browser with WebGL 2 and hardware acceleration enabled. No installation or server is required. Optional photo links need a connection.
 
 ### About the project
