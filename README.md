@@ -4,7 +4,7 @@
 
 # VEKTÖR İstanbul
 
-**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) · [Türkçe](README.tr.md)**
+**[▶ Play VEKTÖR İstanbul](https://can-ozbey-vektor.mamiozbey.chatgpt.site/) · [Download for offline play](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.3.0/Vektor-Istanbul.zip) · [Türkçe](README.tr.md)**
 
 </div>
 
@@ -21,13 +21,23 @@ Press **Uçuşa Başla** to start. Use **W / S** for throttle and the **arrow ke
 | ![Water and bridge approach](media/low.jpg) | ![Bridge from the cockpit](media/cockpit.jpg) |
 | Listen for the wind building over the engines as you accelerate. | Watch your G load in a bank and use **Space** to brake. |
 
-### Take a closer look
+### New in 1.3 · Beşiktaş Çarşı
 
-[Visit Beşiktaş waterfront](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/23). Press **G** to step down to the square and drag to look around. Find the tiled ferry terminal, the Naval Museum and the monument to Barbarossa. Pick **Buradan Uç** to fly over the same spot. Use **B** to return to the guide.
+[Step inside the fish market](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/29) and look up at the three-legged concrete canopy. Then follow the flags along Köyiçi. Eight new stops take you from the eagles of Beşiktaş to the theatre, the mosque courtyard and a rooftop car park. Press **G** to switch between the street and the sky.
+
+| [Fish market](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/29) | [Köyiçi](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/30) |
+| --- | --- |
+| ![Market lights and fish stalls](media/market.jpg) | ![Bunting, cafés and the pedestrian street](media/koyici.jpg) |
+| [Sinan Paşa Mosque](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/33) | [Beşiktaş Cultural Centre](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/35) |
+| ![The mosque and its domes seen from above](media/courtyard.jpg) | ![The theatre entrance](media/stage.jpg) |
+
+### Return to the waterfront
+
+[Visit Beşiktaş waterfront](https://can-ozbey-vektor.mamiozbey.chatgpt.site/#kiyi/23). Press **G** to step down to the square and drag to look around. Find the tiled ferry terminal, the Naval Museum and the monument to Barbarossa. Pick **Buradan Uç** to fly over the same spot. Use **B** to return to the 36-stop guide.
 
 ### Play offline
 
-1. Download [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.2.0/Vektor-Istanbul.zip) from the latest release.
+1. Download [Vektor-Istanbul.zip](https://github.com/canozbey0/Vektor-Istanbul-Release/raw/refs/heads/downloads/1.3.0/Vektor-Istanbul.zip) from the latest release.
 2. Extract **Vektor.html** and open it in a recent desktop browser with WebGL 2 and hardware acceleration enabled. No installation or server is required. Optional photo links need a connection.
 
 ### About the project
